@@ -1,0 +1,16 @@
+# Environment
+.env
+env
+
+# Firebase key
+firebase_key.json
+
+# Virtual environments
+venv/
+rag_env/
+
+# Python cache
+__pycache__/
+
+# JSON (only if sensitive)
+*.json
